@@ -1,2 +1,5 @@
 # spark-lint
-Lightweight Rust utilities and helpers (spark-lint)
+
+Lightweight `Rust` utilities maintained by @violet-shard7.
+
+- Focus: Maintaining internal platforms, CI pipelines, and release automation.
